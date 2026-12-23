@@ -1,0 +1,41 @@
+# Python / local environments
+.venv/
+app/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Python build & test artifacts
+app/build_pyinstaller/
+app/build_whaledock.log
+app/dist/
+app/*.spec
+**/.pytest_cache/
+pytest-of-*/
+app/tests/.pytest_cache/
+
+# Runtime data, local config and secrets (never commit these)
+app/tmp*/
+**/bubble_ui.json
+**/harness-bridge/
+config.json
+library.db*
+api_key.dat
+thumbs/
+remote_thumbs/
+*.log
+
+# Local QA / dev scratch files
+.devdata/
+.devrepo/
+.uitestdata/
+.uitestrepo/
+_qa/
+_screens/
+.probe/
+*.tmp
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

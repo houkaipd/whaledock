@@ -1,0 +1,4 @@
+# DSH 客户端背景插件：把鲸坞当前壁纸带到 DSH 窗口底下。
+- insert:
+    - id: whaledock-background
+      name: dsh-whaledock-background

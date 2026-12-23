@@ -1,0 +1,43 @@
+{
+  "name": "dsh-whaledock-background",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "让 DeepSeek Harness 客户端背景实时跟随鲸坞的当前壁纸，也可以在 DSH 设置里固定一张鲸坞图库图片并单独调暗化与模糊。",
+  "main": "host.js",
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.png",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "README.md",
+    "icon.png"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": []
+    }
+  },
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "wallpaper",
+    "whaledock"
+  ],
+  "license": "MIT"
+}

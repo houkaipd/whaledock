@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "WhaleDock background",
+    "description": "Let the DeepSeek Harness client background follow the wallpaper currently shown by WhaleDock (portrait wallpapers are skipped; landscape only), or pin one landscape image from the WhaleDock library and tune dimming and blur under Settings → WhaleDock background. Adds only a background layer: DSH layout and chat content stay untouched. Local only; nothing is uploaded. When WhaleDock is closed the last wallpaper stays; disabling the plugin restores the default DSH background."
+  }
+}
